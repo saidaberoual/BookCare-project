@@ -1,0 +1,68 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background-color:#f4f7fb;
+}
+
+/* Header */
+
+header{
+    background-color:#2c7be5;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Navigation */
+
+nav{
+    background-color:#1a5fb4;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+/* Doctors section */
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:8px;
+}
+
+/* Titles */
+
+h2{
+    color:#2c7be5;
+}
+
+h3{
+    color:#1a5fb4;
+}
+
+/* Doctor information */
+
+section p{
+    margin:6px 0;
+}
+
+/* Footer */
+
+footer{
+    background:#2c7be5;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
